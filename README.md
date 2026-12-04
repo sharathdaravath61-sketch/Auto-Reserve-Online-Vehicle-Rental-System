@@ -1,2 +1,93 @@
-# Auto-Reserve-Online-Vehicle-Rental-System
-Online Vehicle Reservation and Rental System – Project Source Code, Algorithm and Documentation.
+# Auto-Reserve Online Vehicle Rental System
+
+## 1. Introduction
+
+The Auto-Reserve Online Vehicle Rental System is a proposed online platform that allows users to search, reserve, and rent vehicles conveniently.
+
+### Problem Statement
+
+Traditional vehicle rental processes may require customers to visit rental offices and manually check vehicle availability. This project aims to provide an online reservation process that makes vehicle searching and booking easier.
+
+## 2. Proposed System
+
+The proposed system provides the following features:
+
+- User Registration and Login
+- Vehicle Searching
+- Vehicle Availability Checking
+- Vehicle Selection
+- Online Reservation
+- Booking Confirmation
+
+### Objectives
+
+- To simplify the vehicle rental process.
+- To reduce manual booking work.
+- To provide easy vehicle searching.
+- To check vehicle availability.
+- To maintain reservation details.
+
+## 3. System Workflow
+
+1. Start the application.
+2. Register or log in.
+3. Verify user details.
+4. Display available vehicles.
+5. Search and select a vehicle.
+6. Check vehicle availability.
+7. Enter booking details.
+8. Process payment.
+9. Confirm the reservation.
+10. Generate booking confirmation.
+
+Refer to `flowchart.md` for the system workflow.
+
+## 4. Algorithm Design and Development
+
+The project algorithm is documented in `algorithm.md`.
+
+It describes the steps involved in user authentication, vehicle searching, availability checking, reservation, payment processing, and booking confirmation.
+
+## 5. Tools and Technologies
+
+The programming languages, frameworks, libraries, database, and development environment will be documented here according to the technologies actually used in the project.
+
+## 6. Experimental Results
+
+This section will contain:
+
+- Application screenshots.
+- Sample inputs and outputs.
+- Test cases.
+- Preliminary testing results.
+
+## 7. GitHub Repository Details
+
+**Repository Name:** Auto-Reserve-Online-Vehicle-Rental-System
+
+**Repository URL:** https://github.com/sharathdaravath61-sketch/Auto-Reserve-Online-Vehicle-Rental-System
+
+### Project Files
+
+- `README.md` – Project introduction and documentation.
+- `algorithm.md` – Proposed project algorithm.
+- `flowchart.md` – System workflow.
+- `Auto_Reserve 1 batch.pptx` – Project presentation.
+
+## 8. Conclusion
+
+The Auto-Reserve Online Vehicle Rental System aims to simplify vehicle reservation through an online platform. It provides a structured workflow for searching vehicles, checking availability, and making reservations.
+
+### Future Scope
+
+- Online payment gateway integration.
+- Real-time vehicle tracking.
+- Mobile application development.
+- Advanced vehicle search and filtering.
+
+## 9. References
+
+- GitHub Documentation: https://docs.github.com/
+- Project Algorithm Documentation.
+- Project Flowchart Documentation.
+- Relevant books and research papers to be added.
