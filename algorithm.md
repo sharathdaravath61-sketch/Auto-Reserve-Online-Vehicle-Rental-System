@@ -1,27 +1,16 @@
-# Algorithm – Auto Reserve Vehicle Rental System
+## Implementation Progress
 
-## Objective
-To provide an online platform where users can search, reserve and rent vehicles.
+### Algorithm Development Status
 
-## Step-by-Step Algorithm
+1. User registration and login workflow – Algorithm designed.
+2. User authentication – Algorithm step defined.
+3. Vehicle searching and filtering – Algorithm step defined.
+4. Vehicle availability checking – Algorithm step defined.
+5. Vehicle reservation – Algorithm step defined.
+6. Booking details collection – Algorithm step defined.
+7. Payment processing – Algorithm step defined.
+8. Booking confirmation – Algorithm step defined.
 
-1. Start the application.
-2. Display the home page.
-3. Ask the user to register or log in.
-4. Verify the user's login details.
-5. Display the available vehicles.
-6. Allow the user to search and filter vehicles.
-7. Select the required vehicle.
-8. Check the vehicle's availability.
-9. If the vehicle is unavailable, display a message and return to vehicle search.
-10. If available, proceed to reservation.
-11. Collect the required booking details.
-12. Process the payment.
-13. If payment is successful, confirm the reservation.
-14. Generate the booking confirmation.
-15. Store the reservation details.
-16. Display the confirmation to the user.
-17. Stop.
+### Implementation Notes
 
-## Expected Output
-The user successfully reserves an available vehicle through the online reservation system.
+The algorithm design describes the complete vehicle reservation workflow. The actual implementation and testing status will be updated as development progresses.
