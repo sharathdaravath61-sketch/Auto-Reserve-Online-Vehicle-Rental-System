@@ -94,15 +94,22 @@ This section will contain:
 
 ## 8. Conclusion
 
-The Auto-Reserve Online Vehicle Rental System aims to simplify vehicle reservation through an online platform. It provides a structured workflow for searching vehicles, checking availability, and making reservations.
+The Auto-Reserve Online Vehicle Rental System is a proposed web-based platform designed to make vehicle rental and reservation easier and more convenient.
 
-### Future Scope
+The system aims to reduce manual booking work, simplify vehicle searching, check vehicle availability, and provide a smooth reservation process.
 
-- Online payment gateway integration.
-- Real-time vehicle tracking.
-- Mobile application development.
-- Advanced vehicle search and filtering.
+## Future Scope
 
+1. Online payment gateway integration.
+2. Real-time vehicle availability updates.
+3. Mobile application development.
+4. GPS-based vehicle tracking.
+5. Customer reviews and ratings.
+6. Advanced vehicle search and filtering.
+
+## Project Status
+
+The project is currently in the planning and documentation stage. Software development and implementation are planned for future work.
 ## 9. References
 
 - GitHub Documentation: https://docs.github.com/
