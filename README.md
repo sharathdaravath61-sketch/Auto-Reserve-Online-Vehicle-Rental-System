@@ -50,7 +50,25 @@ It describes the steps involved in user authentication, vehicle searching, avail
 
 ## 5. Tools and Technologies
 
-The programming languages, frameworks, libraries, database, and development environment will be documented here according to the technologies actually used in the project.
+The following technologies are proposed for developing the Auto-Reserve Online Vehicle Rental System.
+
+### Frontend Technologies
+- HTML – To create the structure of web pages.
+- CSS – To design and style the website.
+- JavaScript – To provide interactive features.
+
+### Backend Technology
+- PHP – To handle server-side operations and booking requests.
+
+### Database
+- MySQL – To store user details, vehicle information, and reservation records.
+
+### Development Tools
+- Visual Studio Code – For writing and editing code.
+- GitHub – For project documentation and version control.
+- XAMPP – For local development and database management.
+
+**Note:** These are proposed technologies. Actual implementation has not started.
 
 ## 6. Experimental Results
 
